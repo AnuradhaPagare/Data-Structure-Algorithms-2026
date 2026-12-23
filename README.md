@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1392-longest-happy-prefix) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2000-reverse-prefix-of-word](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2000-reverse-prefix-of-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -680,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/0455-assign-cookies) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1921-eliminate-maximum-number-of-monsters) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2567-minimum-score-by-changing-two-elements) |
