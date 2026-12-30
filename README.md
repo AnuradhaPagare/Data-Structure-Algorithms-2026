@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2000-reverse-prefix-of-word](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1202-smallest-string-with-swaps) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2301-match-substring-after-replacement) |
 | [2367-number-of-arithmetic-triplets](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2367-number-of-arithmetic-triplets) |
 | [2424-longest-uploaded-prefix](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2424-longest-uploaded-prefix) |
@@ -978,6 +981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0819-most-common-word](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/0819-most-common-word) |
 | [1267-count-servers-that-communicate](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnuradhaPagare/Data-Structure-Algorithms-2026/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
